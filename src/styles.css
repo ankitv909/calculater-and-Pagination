@@ -1,0 +1,40 @@
+:root {
+  --heading-color: #2b2f36;
+  --primary-dark: #1f9d55;
+  --brand-color-dark: #0a7f3f;
+}
+
+body {
+  font-family: Inter, system-ui, Arial, sans-serif;
+  margin: 0;
+  background: #f7f9fb;
+}
+
+.container { max-width: 880px; margin: 2rem auto; padding: 0 1rem; }
+
+h1 { font-weight: 700; color: var(--heading-color); margin-bottom: 1rem; }
+
+nav { display: flex; gap: 10px; margin-bottom: 20px; }
+a { text-decoration: none; }
+
+.btn { padding: 10px 16px; border: none; border-radius: 8px; cursor: pointer; }
+.btn.green { background: #2ecc71; color: #fff; }
+.btn.red { background: #e74c3c; color: #fff; }
+.btn.ghost { background: #ecf0f1; }
+
+.card { background: #fff; border-radius: 12px; box-shadow: 0 6px 24px rgba(0,0,0,.06); padding: 24px; }
+
+.symbol { width: 30px; text-align: center; font-weight: 700; }
+.total-operations { color: var(--heading-color); font-size: 1.1rem; font-weight: 700; }
+
+.result-container .result-value {
+  background: #fff; max-height: 44px; color: var(--primary-dark);
+  padding: 6px 32px; border-radius: 32px; font-size: 1.2rem; font-weight: 700;
+}
+
+input[type=number], input[type=text] {
+  padding: 10px 12px; border: 1px solid #dcdfe4; border-radius: 8px; width: 160px;
+}
+
+.row { display: flex; gap: 12px; align-items: center; }
+.grid { display: grid; gap: 12px; }
